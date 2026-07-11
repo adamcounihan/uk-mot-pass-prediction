@@ -19,5 +19,5 @@ Data is not committed to this repository. See data/README.md for download instru
 
 This project focuses on initial tests for Class 4 vehicles (cars and light passenger vehicles). 
 Retests are excluded, since they occur after rectification and would bias the pass rate. 
-Pass after Rectification at Station (PRS) is treated as a failure, because the vehicle presented with defects requiring correction rather than arriving in a passing state.
+Pass after Rectification at Station (PRS) results are excluded, so the model predicts a clean pass/fail outcome, meaning borderline cases fixed-on-site are not modelled.
 The model uses vehicle age (derived from first use date and test date), mileage, fuel type, make, and engine size as features.
