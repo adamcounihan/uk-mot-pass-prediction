@@ -17,7 +17,7 @@ Data is not committed to this repository. See data/README.md for download instru
 
 ## Approach
 
-This project focuses on initial tests for Class 4 vehicles (cars and light passenger vehicles). 
+This project focuses on initial tests for Class 4 vehicles (cars and light passenger vehicles) in January 2025. 
 Retests are excluded, since they occur after rectification and would bias the pass rate. 
 Pass after Rectification at Station (PRS) results are excluded, so the model predicts a clean pass/fail outcome, meaning borderline cases fixed-on-site are not modelled.
 The model uses vehicle age (derived from first use date and test date), mileage, fuel type, make, and engine size as features.

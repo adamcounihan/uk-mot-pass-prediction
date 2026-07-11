@@ -16,8 +16,11 @@ Licence: Contains information licensed under the Open Government Licence v3.0.
 
 1. Visit https://open.data.dvsa.gov.uk/mot-anonymised/index.html  
 2. Select the dataset named: `MOT testing data results extracts (2025)`
-3. Download the ZIP file
-4. Unzip the file, and save the CSVs to `data/raw/`
+3. Download and extract the ZIP file
+4. Locate the January extract, named dft_test_result_extract_202501.csv
+5. Move this file into the project’s `data/raw/` directory.
+
+The monthly files are named sequentially using the format YYYYMM; for example, January is 202501, February is 202502, and December is 202512. Only the January extract is used in this project.
 
 ## Directory structure
 
